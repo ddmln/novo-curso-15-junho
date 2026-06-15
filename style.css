@@ -22,3 +22,23 @@
     margin: 0;
     font-size: 24px;
 }
+
+/* Labels dos checkboxes */
+label {
+    font-size: 20px;
+}
+
+/* Checkboxes personalizados */
+.checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+/* Contêiner dos checkboxes */
+.parametro-senha-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+}
